@@ -1,0 +1,21 @@
+import React from 'react';
+import { View, Text, StyleSheet } from 'react-native';
+import { useLocalSearchParams } from 'expo-router';
+import { colors, fonts, fontSizes, spacing } from '../../../src/config/theme';
+import ScreenWrapper from '../../../src/components/layout/ScreenWrapper';
+
+export default function StaffChatThreadScreen() {
+  const { conversationId } = useLocalSearchParams<{ conversationId: string }>();
+  return (
+    <ScreenWrapper scrollable={false}>
+      <View style={styles.container}>
+        <Text style={styles.title}>Chat</Text>
+      </View>
+    </ScreenWrapper>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: { flex: 1, padding: spacing.lg },
+  title: { fontFamily: fonts.heading.bold, fontSize: fontSizes.xl, color: colors.charcoal },
+});
