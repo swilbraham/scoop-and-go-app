@@ -63,8 +63,9 @@ export const BOOKING_STATUSES = {
 } as const;
 
 export const CONTACT = {
-  phone: '07724 564683',
-  phoneLink: 'tel:07724564683',
-  email: 'simonwilbraham@sky.com',
+  phone: '0330 043 0508',
+  phoneLink: 'tel:03300430508',
+  email: 'hello@scoopandgo.uk',
+  website: 'www.scoopandgo.uk',
   region: 'Merseyside & Cheshire',
 } as const;
